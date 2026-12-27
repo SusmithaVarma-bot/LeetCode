@@ -42,9 +42,7 @@ Example 3:
 
 ## Solution
 
-- **Language**: Python3
-- **Runtime**: 183 ms
-- **Memory**: 40.8 MB
+- **Language**: markdown
 
 ---
 
