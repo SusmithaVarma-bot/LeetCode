@@ -51,7 +51,7 @@ Example 4:
 
 - **Language**: Python3
 - **Runtime**: 0 ms
-- **Memory**: 19.3 MB
+- **Memory**: 18.9 MB
 
 ---
 
