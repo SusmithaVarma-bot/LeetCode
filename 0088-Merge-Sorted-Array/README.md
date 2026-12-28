@@ -61,7 +61,7 @@ Note that because m = 0, there are no elements in nums1. The 0 is only there to 
 
 - **Language**: Python3
 - **Runtime**: 0 ms
-- **Memory**: 19 MB
+- **Memory**: 19.2 MB
 
 ---
 
