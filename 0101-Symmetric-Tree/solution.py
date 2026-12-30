@@ -14,4 +14,5 @@ class Solution:
             if left.val != right.val:
                 return False
             return (isMirror(left.left, right.right) and (left.right, right.left))
+            return isMirror(root.left, root.right)
         
